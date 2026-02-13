@@ -1,0 +1,13 @@
+main{
+    height: 100vh;
+}
+
+#Nav .nav-link:hover{
+color: #1e202b;
+transition: 0.7s;
+}
+
+#icons a i:hover{
+color: #009ad8;
+transition: 0.7s;
+}
